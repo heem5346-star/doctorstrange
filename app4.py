@@ -5,7 +5,7 @@ from io import BytesIO
 
 def main():
     st.set_page_config(page_title="DR.STRANGE - VVIET Multimedia Hub", layout="wide")
-    st.image("drstrange.webp")
+    st.image("drstrange.png")
     st.title(" DR STRANGE Multi-Functional Media Hub")
     
     # Create Tabs for Video, YouTube, and PDF
